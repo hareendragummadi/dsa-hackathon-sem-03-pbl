@@ -1,0 +1,8 @@
+Put the PostgreSQL JDBC driver jar here, named exactly:
+
+    postgresql.jar
+
+Download it from: https://jdbc.postgresql.org/download/
+(Pick the latest "postgresql-x.x.x.jar", then rename it to postgresql.jar,
+or just update the path in .classpath / Eclipse Build Path to match the
+filename you downloaded.)
